@@ -2,3 +2,4 @@ if x=10
 y=10
 then x=y
 x=y=20
+x/2
